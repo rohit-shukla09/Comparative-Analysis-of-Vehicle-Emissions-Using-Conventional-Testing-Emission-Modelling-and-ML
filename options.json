@@ -1,0 +1,394 @@
+{
+ "Certificate Manufacturer Name": [
+  "Altech",
+  "Audi",
+  "Auto Gas America",
+  "BMW",
+  "Blossman Services, ",
+  "CNG Interstate of O",
+  "DRPC, LLC",
+  "Drive Right",
+  "Eco Vehicle Stag",
+  "Ensida Energy",
+  "FCA US LLC",
+  "FOMOCO",
+  "Falcon Lab LLC",
+  "G&K",
+  "GM",
+  "Honda",
+  "Hyundai",
+  "IMPCO",
+  "Icom",
+  "Ineos Automotive Li",
+  "Intelligent Motor",
+  "Jaguar Land Rover L",
+  "Kia",
+  "Landi Renzo",
+  "M-tech Solutions In",
+  "MAZDA",
+  "Maserati",
+  "Mercedes-Benz",
+  "Mitsubishi Motors Co",
+  "Mobility Ventures L",
+  "NGC",
+  "Nissan",
+  "Porsche",
+  "PowerFuel CNG Conve",
+  "Redmer Strategic Pr",
+  "Roush",
+  "Subaru",
+  "Suzuki",
+  "Toyota",
+  "Volkswagen",
+  "Volkswagen Group of",
+  "WETL",
+  "Wing Fuel Systems",
+  "World CNG",
+  "aston martin"
+ ],
+ "Represented Test Vehicle Make": [
+  "2014 Mercedes Benz",
+  "2018 Mercees Benz",
+  "AUDI",
+  "Aston Martin",
+  "Audi",
+  "BENTLEY",
+  "BMW",
+  "BUICK",
+  "Bentley",
+  "CADILLAC",
+  "CHEVROLET",
+  "CHRYSLER",
+  "Cadillac",
+  "Chevrolet",
+  "Chrysler",
+  "Dodge",
+  "FCA",
+  "FERRARI",
+  "FORD",
+  "Fiat",
+  "Ford",
+  "GMC",
+  "General Motors",
+  "Genesis",
+  "HONDA",
+  "HYUNDAI",
+  "Hyundai",
+  "INEOS Automotive Ltd",
+  "INFINITI",
+  "Jeep",
+  "KIA",
+  "Kia",
+  "LAMBORGHINI",
+  "LAND ROVER",
+  "LEXUS",
+  "LINCOLN",
+  "Lamborghini",
+  "Land Rover",
+  "Lincoln",
+  "MASERATI",
+  "MAZDA",
+  "MBV",
+  "MERCEDES BENZ",
+  "MITSUBISHI",
+  "MV",
+  "Maserati",
+  "Mazda",
+  "Mercedes Benz",
+  "Mercedes-Benz",
+  "NISSAN",
+  "Porsche",
+  "RAM",
+  "Ram",
+  "Range Rover",
+  "Roush",
+  "SUBARU",
+  "SUZUKI",
+  "TOYOTA",
+  "Toyota",
+  "VOLKSWAGEN",
+  "VPG",
+  "VW",
+  "Volkswagen"
+ ],
+ "Vehicle Class": [
+  "LDT1",
+  "LDT2",
+  "LDT3",
+  "LDT4"
+ ],
+ "Hybrid Yes/No?": [
+  "N",
+  "Y"
+ ],
+ "Transmission Type": [
+  "A",
+  "AM",
+  "AMS",
+  "CVT",
+  "M",
+  "SA",
+  "SCV"
+ ],
+ "Test Fuel": [
+  "23",
+  "38",
+  "41",
+  "42",
+  "46",
+  "47",
+  "48",
+  "49",
+  "61"
+ ],
+ "Emission Standard Level Description": [
+  "California LEV-II LEV",
+  "California LEV-II LEV160",
+  "California LEV-II SULEV",
+  "California LEV-II ULEV",
+  "California LEV-II ULEV125",
+  "California LEV-III LEV160",
+  "California LEV-III SULEV20",
+  "California LEV-III SULEV30",
+  "California LEV-III ULEV125",
+  "California LEV-III ULEV50",
+  "California LEV-III ULEV70",
+  "California LEV-IV SULEV125",
+  "California LEV-IV SULEV20",
+  "California LEV-IV SULEV30",
+  "California LEV-IV ULEV125",
+  "California LEV-IV ULEV40",
+  "California LEV-IV ULEV50",
+  "California LEV-IV ULEV70",
+  "Federal Tier 1",
+  "Federal Tier 2 Bin 2",
+  "Federal Tier 2 Bin 3",
+  "Federal Tier 2 Bin 4",
+  "Federal Tier 2 Bin 5",
+  "Federal Tier 2 Bin 8",
+  "Federal Tier 3 Bin 125",
+  "Federal Tier 3 Bin 160",
+  "Federal Tier 3 Bin 20",
+  "Federal Tier 3 Bin 30",
+  "Federal Tier 3 Bin 50",
+  "Federal Tier 3 Bin 70",
+  "Federal Tier 3 Transitional Bin 110",
+  "Federal Tier 3 Transitional Bin 85",
+  "Other"
+ ],
+ "Certification Region": [
+  "CA",
+  "FA"
+ ],
+ "make_by_manufacturer": {
+  "Altech": [
+   "Ford"
+  ],
+  "Audi": [
+   "AUDI"
+  ],
+  "Auto Gas America": [
+   "CHEVROLET",
+   "Cadillac",
+   "Chevrolet",
+   "GMC"
+  ],
+  "BMW": [
+   "BMW"
+  ],
+  "Blossman Services, ": [
+   "Chevrolet",
+   "Dodge",
+   "FCA",
+   "Ford",
+   "General Motors",
+   "Toyota",
+   "VPG"
+  ],
+  "CNG Interstate of O": [
+   "Ford",
+   "GMC"
+  ],
+  "DRPC, LLC": [
+   "CHRYSLER"
+  ],
+  "Drive Right": [
+   "CHRYSLER"
+  ],
+  "Eco Vehicle Stag": [
+   "Chevrolet",
+   "FORD",
+   "Ford"
+  ],
+  "Ensida Energy": [
+   "Chrysler"
+  ],
+  "FCA US LLC": [
+   "Chrysler",
+   "Dodge",
+   "Fiat",
+   "Jeep",
+   "RAM",
+   "Ram"
+  ],
+  "FOMOCO": [
+   "FORD",
+   "Ford",
+   "LINCOLN",
+   "Lincoln"
+  ],
+  "Falcon Lab LLC": [
+   "CHRYSLER"
+  ],
+  "G&K": [
+   "FERRARI",
+   "MERCEDES BENZ"
+  ],
+  "GM": [
+   "BUICK",
+   "CADILLAC",
+   "CHEVROLET",
+   "GMC"
+  ],
+  "Honda": [
+   "HONDA"
+  ],
+  "Hyundai": [
+   "Genesis",
+   "HYUNDAI",
+   "Hyundai"
+  ],
+  "IMPCO": [
+   "Ford",
+   "GMC"
+  ],
+  "Icom": [
+   "Chevrolet",
+   "Ford"
+  ],
+  "Ineos Automotive Li": [
+   "INEOS Automotive Ltd"
+  ],
+  "Intelligent Motor": [
+   "2014 Mercedes Benz",
+   "2018 Mercees Benz"
+  ],
+  "Jaguar Land Rover L": [
+   "LAND ROVER",
+   "Land Rover",
+   "Range Rover"
+  ],
+  "Kia": [
+   "KIA",
+   "Kia"
+  ],
+  "Landi Renzo": [
+   "FORD"
+  ],
+  "M-tech Solutions In": [
+   "Ford"
+  ],
+  "MAZDA": [
+   "MAZDA",
+   "Mazda"
+  ],
+  "Maserati": [
+   "MASERATI",
+   "Maserati"
+  ],
+  "Mercedes-Benz": [
+   "Mercedes-Benz"
+  ],
+  "Mitsubishi Motors Co": [
+   "MITSUBISHI"
+  ],
+  "Mobility Ventures L": [
+   "MBV",
+   "MV"
+  ],
+  "NGC": [
+   "Ford"
+  ],
+  "Nissan": [
+   "INFINITI",
+   "NISSAN"
+  ],
+  "Porsche": [
+   "Porsche",
+   "VW"
+  ],
+  "PowerFuel CNG Conve": [
+   "Ford"
+  ],
+  "Redmer Strategic Pr": [
+   "CHRYSLER"
+  ],
+  "Roush": [
+   "Roush"
+  ],
+  "Subaru": [
+   "SUBARU"
+  ],
+  "Suzuki": [
+   "SUZUKI"
+  ],
+  "Toyota": [
+   "LEXUS",
+   "TOYOTA"
+  ],
+  "Volkswagen": [
+   "VOLKSWAGEN",
+   "VW"
+  ],
+  "Volkswagen Group of": [
+   "AUDI",
+   "Audi",
+   "BENTLEY",
+   "Bentley",
+   "LAMBORGHINI",
+   "Lamborghini",
+   "VOLKSWAGEN",
+   "VW",
+   "Volkswagen"
+  ],
+  "WETL": [
+   "Mercedes Benz"
+  ],
+  "Wing Fuel Systems": [
+   "Ford"
+  ],
+  "World CNG": [
+   "Dodge"
+  ],
+  "aston martin": [
+   "Aston Martin"
+  ]
+ },
+ "ranges": {
+  "Model Year": [
+   2014.0,
+   2022.0,
+   2027.0
+  ],
+  "Displacement (L)": [
+   1.0,
+   2.996,
+   6.4
+  ],
+  "Curb Weight (lbs.)": [
+   2511.0,
+   4747.0,
+   9300.0
+  ],
+  "Equivalent Test Weight (lbs.)": [
+   2875.0,
+   5000.0,
+   9500.0
+  ],
+  "Number of Gears": [
+   1.0,
+   8.0,
+   10.0
+  ]
+ }
+}
